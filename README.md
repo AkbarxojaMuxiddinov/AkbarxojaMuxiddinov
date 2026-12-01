@@ -21,7 +21,7 @@
 | 👨‍💻 **Role** | Python Backend Developer · open to **Intern & Junior** roles |
 | 🧰 **Main stack** | Python · Django REST Framework · FastAPI · PostgreSQL |
 | 🤖 **AI workflow** | Claude Code, ChatGPT, Codex — faster delivery, with my own review & tests |
-| 🏗️ **I can build** | REST APIs with JWT auth & roles, background jobs (Celery), Telegram bots, Docker setup |
+| 🏗️ **I can build** | REST APIs with JWT auth & roles, Telegram bots, Docker setup |
 | 📍 **Where** | Tashkent, Uzbekistan — on-site or remote |
 | 📬 **Contact** | [akbarxojamuxiddinov8@gmail.com](mailto:akbarxojamuxiddinov8@gmail.com) |
 
@@ -34,10 +34,10 @@
 > **Solution:** one API for employees, departments, daily check-ins and monthly payroll.
 
 - 🔐 JWT login and **role-based access** — an employee sees only their own data, HR can't create admins
-- ⏰ Automatic **late check-in detection**; payroll and reports run in the background with **Celery + Redis**
+- ⏰ Automatic **late check-in detection** and monthly **payroll calculation**
 - ✅ **Covered by tests** (permissions, auth, attendance rules) · 🐳 Docker Compose · 📘 OpenAPI docs
 
-`Django REST Framework` `JWT` `PostgreSQL` `Celery` `Redis` `Docker`
+`Django REST Framework` `JWT` `PostgreSQL` `Docker`
 
 #### 🤖 [Smart HR Telegram Bot](https://github.com/AkbarxojaMuxiddinov/smart-hr-telegram-bot)
 > **Problem:** small teams have no simple way to track attendance and tasks.<br/>
@@ -47,7 +47,7 @@
 - 📋 Admins assign tasks with deadlines; employees submit photos, files or comments
 - 📊 Attendance and task reports exported to **Excel and PDF**
 
-`FastAPI` `aiogram 3` `SQLAlchemy` `PostgreSQL` `Celery` `Docker`
+`FastAPI` `aiogram 3` `SQLAlchemy` `PostgreSQL` `Docker`
 
 #### 📰 [News.uz Portal](https://github.com/AkbarxojaMuxiddinov/newsuz)
 > A news portal in Uzbek with user accounts, comments, saved articles, subscriptions and Telegram integration.
@@ -59,14 +59,13 @@
 ### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,docker,git,postman&theme=dark" alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, Git, Postman"/>
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,docker,git,postman&theme=dark" alt="Python, Django, FastAPI, PostgreSQL, Docker, Git, Postman"/>
 </p>
 
 | Area | Tools |
 | :--- | :--- |
 | **Backend** | Python, Django, Django REST Framework, FastAPI |
-| **Data** | PostgreSQL, Django ORM, SQLAlchemy, Redis |
-| **Async & jobs** | Celery, Celery Beat |
+| **Data** | PostgreSQL, Django ORM, SQLAlchemy |
 | **Auth & API** | JWT, role-based permissions, OpenAPI / Swagger |
 | **Bots** | aiogram 3, Telegram Bot API |
 | **DevOps & tools** | Docker, Docker Compose, Git, GitHub, Postman |
