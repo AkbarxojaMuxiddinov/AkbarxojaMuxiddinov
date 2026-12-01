@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+Django+%26+FastAPI;Clean+code.+Tested.+Documented.;Open+to+Junior+%2F+Intern+backend+roles+%F0%9F%9A%80" alt="I build REST APIs with Django and FastAPI"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+Django+%26+FastAPI;I+ship+faster+with+AI+%E2%80%94+and+review+every+line;Clean+code.+Tested.+Documented.;Open+to+Junior+%2F+Intern+backend+roles+%F0%9F%9A%80" alt="I build REST APIs with Django and FastAPI"/>
 </p>
 
 <p align="center">
@@ -20,6 +20,7 @@
 | :--- | :--- |
 | 👨‍💻 **Role** | Junior Python Backend Developer |
 | 🧰 **Main stack** | Python · Django REST Framework · FastAPI · PostgreSQL |
+| 🤖 **AI workflow** | Claude Code, ChatGPT, Codex — faster delivery, with my own review & tests |
 | 🏗️ **I can build** | REST APIs with JWT auth & roles, background jobs (Celery), Telegram bots, Docker setup |
 | 📍 **Where** | Tashkent, Uzbekistan — on-site or remote |
 | 📬 **Contact** | [akbarxojamuxiddinov8@gmail.com](mailto:akbarxojamuxiddinov8@gmail.com) |
@@ -70,16 +71,29 @@
 | **Bots** | aiogram 3, Telegram Bot API |
 | **DevOps & tools** | Docker, Docker Compose, Git, GitHub, Linux, Postman |
 | **Testing** | pytest, Django TestCase |
+| **AI tools** | Claude Code, ChatGPT, OpenAI Codex |
 
 ---
 
-### 🧭 How I work
+### 🤖 AI-assisted development
 
-```text
-Understand the task  →  design the API  →  write the code  →  test it  →  document it
-```
+<p align="center">
+  <img src="https://img.shields.io/badge/Claude%20Code-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude Code"/>
+  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
+  <img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex"/>
+</p>
 
-I use AI tools for planning and first drafts — then I review every line, write tests and take full responsibility for the result.
+AI is part of my daily toolkit — it helps me move faster, but **I stay the engineer**:
+
+| Step | What AI does | What I do |
+| :--- | :--- | :--- |
+| 🧩 **Plan** | suggests structure & API design | choose the approach, define models and endpoints |
+| ⌨️ **Build** | drafts boilerplate & repetitive code | adapt it to the project, keep it clean and consistent |
+| 🔍 **Review** | points out possible bugs | read every line, check security & edge cases |
+| ✅ **Test** | helps write test cases | run them, fix failures, make sure it really works |
+| 📘 **Document** | drafts README & docstrings | keep docs accurate and up to date |
+
+> **Result:** features ship faster — and I can explain and defend every line of my code.
 
 ---
 
