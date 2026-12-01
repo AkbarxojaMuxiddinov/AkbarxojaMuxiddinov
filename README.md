@@ -100,7 +100,6 @@ AI is part of my daily toolkit — it helps me move faster, but **I stay the eng
 ### 🎯 Right now
 
 - 🔭 Looking for an **Intern or Junior Python Backend** position
-- 🌱 Learning **CI/CD, deployment and system design**
 - 🤝 Open to freelance tasks and team projects
 
 ---
