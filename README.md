@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+Django+%26+FastAPI;I+ship+faster+with+AI+%E2%80%94+and+review+every+line;Clean+code.+Tested.+Documented.;Open+to+Intern+%26+Junior+backend+roles+%F0%9F%9A%80" alt="I build REST APIs with Django and FastAPI"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+Django;I+ship+faster+with+AI+%E2%80%94+and+review+every+line;Clean+code.+Tested.+Documented.;Open+to+Intern+%26+Junior+backend+roles+%F0%9F%9A%80" alt="I build REST APIs with Django"/>
 </p>
 
 <p align="center">
@@ -19,9 +19,10 @@
 | | |
 | :--- | :--- |
 | 👨‍💻 **Role** | Python Backend Developer · open to **Intern & Junior** roles |
-| 🧰 **Main stack** | Python · Django REST Framework · FastAPI · PostgreSQL |
+| 🧰 **Main stack** | Python · Django · Django REST Framework |
+| 🌱 **Basic knowledge** | FastAPI · SQL / PostgreSQL · JWT · Docker |
 | 🤖 **AI workflow** | Claude Code, ChatGPT, Codex — faster delivery, with my own review & tests |
-| 🏗️ **I can build** | REST APIs with JWT auth & roles, Telegram bots, Docker setup |
+| 🏗️ **I can build** | REST APIs with Django REST Framework, Telegram bots |
 | 📍 **Where** | Tashkent, Uzbekistan — on-site or remote |
 | 📬 **Contact** | [akbarxojamuxiddinov8@gmail.com](mailto:akbarxojamuxiddinov8@gmail.com) |
 
@@ -64,13 +65,14 @@
 
 | Area | Tools |
 | :--- | :--- |
-| **Backend** | Python, Django, Django REST Framework, FastAPI |
-| **Data** | PostgreSQL, Django ORM, SQLAlchemy |
-| **Auth & API** | JWT, role-based permissions, OpenAPI / Swagger |
+| **Backend** | Python, Django, Django REST Framework |
+| **Data** | Django ORM, SQLAlchemy |
+| **API** | Role-based permissions, OpenAPI / Swagger |
 | **Bots** | aiogram 3, Telegram Bot API |
-| **DevOps & tools** | Docker, Docker Compose, Git, GitHub, Postman |
+| **Tools** | Git, GitHub, Postman |
 | **Testing** | pytest, Django TestCase |
 | **AI tools** | Claude Code, ChatGPT, OpenAI Codex |
+| **Basic knowledge** | FastAPI, SQL / PostgreSQL, JWT, Docker |
 
 ---
 
