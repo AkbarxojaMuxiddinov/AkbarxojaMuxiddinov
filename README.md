@@ -17,7 +17,7 @@
 ## 👋 About Me
 
 I'm **Akbarxoja**, a **Python Backend Developer** from Tashkent, Uzbekistan 🇺🇿.
-I completed a **Python Backend Developer** course and have since built **6 backend projects** —
+I completed a **Python Backend Developer** course and have since built **several backend projects** —
 from HR & CRM systems to FinTech and E-Commerce APIs.
 
 I combine solid backend fundamentals with **AI-assisted development**: I use **Claude**, **OpenAI Codex**
@@ -39,10 +39,7 @@ and **ChatGPT** to plan, prototype and refactor faster — and I review and test
 | :---: | :--- | :--- | :--- |
 | 🤖 | [**Smart HR Telegram Bot**](https://github.com/AkbarxojaMuxiddinov/smart-hr-telegram-bot) | FastAPI · aiogram · PostgreSQL · Redis · Celery | HR bot with geofenced check-ins, roles, tasks, reports & automated notifications |
 | 🏢 | [**B2B CRM & HR Management API**](https://github.com/AkbarxojaMuxiddinov/B2B-CRM-HR-Management-API) | Django REST · JWT · Celery · Redis | Employees, departments, attendance tracking & payroll calculation |
-| 🚑 | [**Hospital Dispatch API**](https://github.com/AkbarxojaMuxiddinov/hospital-dispatch-api) | Python · REST API | Emergency calls with assignment of the nearest available ambulance |
-| 💳 | [**Django FinTech API**](https://github.com/AkbarxojaMuxiddinov/django-fintech-api) | Django · DRF | User wallets, balance top-ups & safe account-to-account transfers |
-| 🛒 | [**Django E-Commerce API**](https://github.com/AkbarxojaMuxiddinov/django-ecommerce-api) | Django · DRF | Product catalog, cart, checkout & stock management |
-| 📣 | [**Marketing Agency Backend**](https://github.com/AkbarxojaMuxiddinov/marketing-agency-backend) | Django | Services, portfolio, clients & incoming lead management |
+| 📰 | [**News.uz Portal**](https://github.com/AkbarxojaMuxiddinov/newsuz) | Django · DRF · Telegram | Uzbek news portal with accounts, comments & likes, and Telegram channel integration |
 
 ---
 
