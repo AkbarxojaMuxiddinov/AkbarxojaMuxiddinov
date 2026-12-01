@@ -39,7 +39,7 @@ and **ChatGPT** to plan, prototype and refactor faster — and I review and test
 | :---: | :--- | :--- | :--- |
 | 🤖 | [**Smart HR Telegram Bot**](https://github.com/AkbarxojaMuxiddinov/smart-hr-telegram-bot) | FastAPI · aiogram · PostgreSQL · Redis · Celery | HR bot with geofenced check-ins, roles, tasks, reports & automated notifications |
 | 🏢 | [**B2B CRM & HR Management API**](https://github.com/AkbarxojaMuxiddinov/B2B-CRM-HR-Management-API) | Django REST · JWT · Celery · Redis | Employees, departments, attendance tracking & payroll calculation |
-| 📰 | [**News.uz Portal**](https://github.com/AkbarxojaMuxiddinov/newsuz) | Django · DRF · Telegram | Uzbek news portal with accounts, comments & likes, and Telegram channel integration |
+| 📰 | [**News.uz Portal**](https://github.com/AkbarxojaMuxiddinov/newsuz) | Django · DRF · Telegram | Uzbek news portal with accounts, comments, saved news, subscriptions and Telegram integration |
 
 ---
 
