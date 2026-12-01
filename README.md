@@ -1,9 +1,9 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,100:0d1117&height=160&section=header&text=Akbar%20Muxiddinov&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Junior%20Python%20Backend%20Developer&descSize=18&descAlignY=60" width="100%" alt="Akbar Muxiddinov — Junior Python Backend Developer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,100:0d1117&height=160&section=header&text=Akbar%20Muxiddinov&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Python%20Backend%20Developer&descSize=18&descAlignY=60" width="100%" alt="Akbar Muxiddinov — Python Backend Developer"/>
 </p>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+Django+%26+FastAPI;I+ship+faster+with+AI+%E2%80%94+and+review+every+line;Clean+code.+Tested.+Documented.;Open+to+Junior+%2F+Intern+backend+roles+%F0%9F%9A%80" alt="I build REST APIs with Django and FastAPI"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+Django+%26+FastAPI;I+ship+faster+with+AI+%E2%80%94+and+review+every+line;Clean+code.+Tested.+Documented.;Open+to+Intern+%26+Junior+backend+roles+%F0%9F%9A%80" alt="I build REST APIs with Django and FastAPI"/>
 </p>
 
 <p align="center">
@@ -18,7 +18,7 @@
 
 | | |
 | :--- | :--- |
-| 👨‍💻 **Role** | Junior Python Backend Developer |
+| 👨‍💻 **Role** | Python Backend Developer · open to **Intern & Junior** roles |
 | 🧰 **Main stack** | Python · Django REST Framework · FastAPI · PostgreSQL |
 | 🤖 **AI workflow** | Claude Code, ChatGPT, Codex — faster delivery, with my own review & tests |
 | 🏗️ **I can build** | REST APIs with JWT auth & roles, background jobs (Celery), Telegram bots, Docker setup |
@@ -99,7 +99,7 @@ AI is part of my daily toolkit — it helps me move faster, but **I stay the eng
 
 ### 🎯 Right now
 
-- 🔭 Looking for a **Junior / Intern Python Backend** position
+- 🔭 Looking for an **Intern or Junior Python Backend** position
 - 🌱 Learning **CI/CD, deployment and system design**
 - 🤝 Open to freelance tasks and team projects
 
