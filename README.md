@@ -29,7 +29,7 @@
 ### 🚀 Projects I'm proud of
 
 #### 🏢 [B2B CRM & HR Management API](https://github.com/AkbarxojaMuxiddinov/B2B-CRM-HR-Management-API)
-> **Problem:** companies track staff, attendance and salaries in spreadsheets.
+> **Problem:** companies track staff, attendance and salaries in spreadsheets.<br/>
 > **Solution:** one API for employees, departments, daily check-ins and monthly payroll.
 
 - 🔐 JWT login and **role-based access** — an employee sees only their own data, HR can't create admins
@@ -39,7 +39,7 @@
 `Django REST Framework` `JWT` `PostgreSQL` `Celery` `Redis` `Docker`
 
 #### 🤖 [Smart HR Telegram Bot](https://github.com/AkbarxojaMuxiddinov/smart-hr-telegram-bot)
-> **Problem:** small teams have no simple way to track attendance and tasks.
+> **Problem:** small teams have no simple way to track attendance and tasks.<br/>
 > **Solution:** an HR assistant that lives inside Telegram.
 
 - 📍 Check-in by sending location — the bot verifies the **office geofence** and counts late minutes
