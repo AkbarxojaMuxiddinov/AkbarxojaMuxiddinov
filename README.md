@@ -59,7 +59,7 @@
 ### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,docker,git,linux,postman&theme=dark" alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, Git, Linux, Postman"/>
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,docker,git,postman&theme=dark" alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, Git, Postman"/>
 </p>
 
 | Area | Tools |
@@ -69,7 +69,7 @@
 | **Async & jobs** | Celery, Celery Beat |
 | **Auth & API** | JWT, role-based permissions, OpenAPI / Swagger |
 | **Bots** | aiogram 3, Telegram Bot API |
-| **DevOps & tools** | Docker, Docker Compose, Git, GitHub, Linux, Postman |
+| **DevOps & tools** | Docker, Docker Compose, Git, GitHub, Postman |
 | **Testing** | pytest, Django TestCase |
 | **AI tools** | Claude Code, ChatGPT, OpenAI Codex |
 
