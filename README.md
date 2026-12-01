@@ -1,76 +1,95 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=680&lines=Python+Backend+Developer+%F0%9F%90%8D;I+design+%26+build+REST+APIs+with+FastAPI+and+Django;Open+to+Junior+%2F+Intern+backend+roles+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,100:0d1117&height=160&section=header&text=Akbar%20Muxiddinov&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Junior%20Python%20Backend%20Developer&descSize=18&descAlignY=60" width="100%" alt="Akbar Muxiddinov — Junior Python Backend Developer"/>
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Status-Open%20to%20work-2EA043?style=for-the-badge&labelColor=0d1117" alt="Open to work"/>
-  <img src="https://img.shields.io/badge/Role-Junior%20Python%20Backend-3776AB?style=for-the-badge&labelColor=0d1117" alt="Role"/>
-  <img src="https://img.shields.io/badge/Location-Tashkent%20%7C%20Remote-FFD43B?style=for-the-badge&labelColor=0d1117" alt="Location"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+Django+%26+FastAPI;Clean+code.+Tested.+Documented.;Open+to+Junior+%2F+Intern+backend+roles+%F0%9F%9A%80" alt="I build REST APIs with Django and FastAPI"/>
 </p>
 
 <p align="center">
-  <a href="mailto:akbarxojamuxiddinov8@gmail.com"><img src="https://img.shields.io/badge/Hire%20me-akbarxojamuxiddinov8%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
+  <img src="https://img.shields.io/badge/Open%20to%20work-2EA043?style=for-the-badge&labelColor=0d1117" alt="Open to work"/>
+  <img src="https://img.shields.io/badge/Tashkent%20%7C%20Remote-3776AB?style=for-the-badge&labelColor=0d1117" alt="Tashkent or Remote"/>
+  <a href="mailto:akbarxojamuxiddinov8@gmail.com"><img src="https://img.shields.io/badge/Email%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email me"/></a>
 </p>
 
 ---
 
-## 👋 About Me
+### ⚡ In 30 seconds
 
-I'm **Akbarxoja**, a **Python Backend Developer** from Tashkent, Uzbekistan 🇺🇿.
-I completed a **Python Backend Developer** course and have since built **several backend projects** —
-from an HR & CRM API to a Telegram HR bot and a news portal.
-
-I focus on clean, tested REST APIs and keep learning every week.
-
-**What I bring to a team:**
-
-- ⚙️ **Clean REST APIs** — clear contracts, validation, authentication (JWT) & role-based access
-- 🗄️ **Reliable data layer** — PostgreSQL data modeling, SQLAlchemy / Django ORM, Redis caching
-- ⏱️ **Background processing** — Celery + Redis for notifications, reports and scheduled jobs
-- 📈 **Fast learner** — started young, learning something new every week
+| | |
+| :--- | :--- |
+| 👨‍💻 **Role** | Junior Python Backend Developer |
+| 🧰 **Main stack** | Python · Django REST Framework · FastAPI · PostgreSQL |
+| 🏗️ **I can build** | REST APIs with JWT auth & roles, background jobs (Celery), Telegram bots, Docker setup |
+| 📍 **Where** | Tashkent, Uzbekistan — on-site or remote |
+| 📬 **Contact** | [akbarxojamuxiddinov8@gmail.com](mailto:akbarxojamuxiddinov8@gmail.com) |
 
 ---
 
-## 🚀 Featured Projects
+### 🚀 Projects I'm proud of
 
-| | Project | Tech | What it does |
-| :---: | :--- | :--- | :--- |
-| 🤖 | [**Smart HR Telegram Bot**](https://github.com/AkbarxojaMuxiddinov/smart-hr-telegram-bot) | FastAPI · aiogram · PostgreSQL · Redis · Celery | HR bot with geofenced check-ins, roles, tasks, reports & automated notifications |
-| 🏢 | [**B2B CRM & HR Management API**](https://github.com/AkbarxojaMuxiddinov/B2B-CRM-HR-Management-API) | Django REST · JWT · Celery · Redis | Employees, departments, attendance tracking & payroll calculation |
-| 📰 | [**News.uz Portal**](https://github.com/AkbarxojaMuxiddinov/newsuz) | Django · DRF · Telegram | Uzbek news portal with accounts, comments, saved news, subscriptions and Telegram integration |
+#### 🏢 [B2B CRM & HR Management API](https://github.com/AkbarxojaMuxiddinov/B2B-CRM-HR-Management-API)
+> **Problem:** companies track staff, attendance and salaries in spreadsheets.
+> **Solution:** one API for employees, departments, daily check-ins and monthly payroll.
+
+- 🔐 JWT login and **role-based access** — an employee sees only their own data, HR can't create admins
+- ⏰ Automatic **late check-in detection**; payroll and reports run in the background with **Celery + Redis**
+- ✅ **Covered by tests** (permissions, auth, attendance rules) · 🐳 Docker Compose · 📘 OpenAPI docs
+
+`Django REST Framework` `JWT` `PostgreSQL` `Celery` `Redis` `Docker`
+
+#### 🤖 [Smart HR Telegram Bot](https://github.com/AkbarxojaMuxiddinov/smart-hr-telegram-bot)
+> **Problem:** small teams have no simple way to track attendance and tasks.
+> **Solution:** an HR assistant that lives inside Telegram.
+
+- 📍 Check-in by sending location — the bot verifies the **office geofence** and counts late minutes
+- 📋 Admins assign tasks with deadlines; employees submit photos, files or comments
+- 📊 Attendance and task reports exported to **Excel and PDF**
+
+`FastAPI` `aiogram 3` `SQLAlchemy` `PostgreSQL` `Celery` `Docker`
+
+#### 📰 [News.uz Portal](https://github.com/AkbarxojaMuxiddinov/newsuz)
+> A news portal in Uzbek with user accounts, comments, saved articles, subscriptions and Telegram integration.
+
+`Django` `Django REST Framework` `Telegram API`
 
 ---
 
-## 🛠️ Tech Stack
+### 🛠️ Tech stack
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,postgres,sqlite,redis&theme=dark" alt="Backend & data"/>
-  <br/><br/>
-  <img src="https://skillicons.dev/icons?i=docker,git,github,linux,postman,vscode&theme=dark" alt="Tools"/>
+  <img src="https://skillicons.dev/icons?i=python,django,fastapi,postgres,redis,docker,git,linux,postman&theme=dark" alt="Python, Django, FastAPI, PostgreSQL, Redis, Docker, Git, Linux, Postman"/>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Django%20REST%20Framework-A30000?style=flat-square&logo=django&logoColor=white" alt="DRF"/>
-  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy"/>
-  <img src="https://img.shields.io/badge/Celery-37814A?style=flat-square&logo=celery&logoColor=white" alt="Celery"/>
-  <img src="https://img.shields.io/badge/aiogram-26A5E4?style=flat-square&logo=telegram&logoColor=white" alt="aiogram"/>
-  <img src="https://img.shields.io/badge/JWT-000000?style=flat-square&logo=jsonwebtokens&logoColor=white" alt="JWT"/>
-  <img src="https://img.shields.io/badge/REST%20API-0d1117?style=flat-square&logo=swagger&logoColor=85EA2D" alt="REST API"/>
-</p>
+| Area | Tools |
+| :--- | :--- |
+| **Backend** | Python, Django, Django REST Framework, FastAPI |
+| **Data** | PostgreSQL, Django ORM, SQLAlchemy, Redis |
+| **Async & jobs** | Celery, Celery Beat |
+| **Auth & API** | JWT, role-based permissions, OpenAPI / Swagger |
+| **Bots** | aiogram 3, Telegram Bot API |
+| **DevOps & tools** | Docker, Docker Compose, Git, GitHub, Linux, Postman |
+| **Testing** | pytest, Django TestCase |
 
 ---
 
-## 🤖 How I Work
+### 🧭 How I work
 
-I use AI tools as a pair programmer for planning and drafts — then I review every line, write tests and own the result.
+```text
+Understand the task  →  design the API  →  write the code  →  test it  →  document it
+```
+
+I use AI tools for planning and first drafts — then I review every line, write tests and take full responsibility for the result.
 
 ---
 
-## 📊 GitHub Activity
+### 🎯 Right now
 
-<p align="center">
-  <img width="49%" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=AkbarxojaMuxiddinov&theme=tokyonight" alt="GitHub stats"/>
-</p>
+- 🔭 Looking for a **Junior / Intern Python Backend** position
+- 🌱 Learning **CI/CD, deployment and system design**
+- 🤝 Open to freelance tasks and team projects
+
+---
 
 <p align="center">
   <picture>
@@ -80,25 +99,11 @@ I use AI tools as a pair programmer for planning and drafts — then I review ev
   </picture>
 </p>
 
----
-
-## 🎯 Currently
-
-- 🔭 Looking for a **Junior / Intern Python Backend Developer** position (on-site in Tashkent or remote)
-- 🌱 Learning **Docker, CI/CD & deployment**, then **system design**
-- 🤝 Open to freelance tasks and open-source collaboration
-
----
-
-## 📫 Contact
-
 <p align="center">
-  <a href="mailto:akbarxojamuxiddinov8@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
- 
+  <b>Let's build something reliable together.</b><br/>
+  <a href="mailto:akbarxojamuxiddinov8@gmail.com"><img src="https://img.shields.io/badge/akbarxojamuxiddinov8%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-<p align="center"><i>"I build reliable backend systems — with tests, review and attention to detail."</i></p>
-
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD43B,50:3776AB,100:0d1117&height=110&section=footer" width="100%" alt="footer"/>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,100:0d1117&height=100&section=footer" width="100%" alt=""/>
 </p>
