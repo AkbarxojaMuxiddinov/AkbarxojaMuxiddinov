@@ -1,9 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3776AB,100:0d1117&height=160&section=header&text=Akbar%20Muxiddinov&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Python%20Backend%20Developer&descSize=18&descAlignY=60" width="100%" alt="Akbar Muxiddinov — Python Backend Developer"/>
-</p>
-
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=640&lines=I+build+REST+APIs+with+Django;I+ship+faster+with+AI+%E2%80%94+and+review+every+line;Clean+code.+Tested.+Documented.;Open+to+Intern+%26+Junior+backend+roles+%F0%9F%9A%80" alt="I build REST APIs with Django"/>
+  <img src="./assets/intro.svg" width="100%" alt="Akbar Muxiddinov, Python Backend Developer: animated intro with tech stack, projects and contact"/>
 </p>
 
 <p align="center">
