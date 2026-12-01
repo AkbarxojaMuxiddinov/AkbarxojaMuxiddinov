@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=680&lines=Python+Backend+Developer+%F0%9F%90%8D;I+design+%26+build+REST+APIs+with+FastAPI+and+Django;I+ship+faster+with+Claude%2C+Codex+%26+ChatGPT+%F0%9F%A4%96;Open+to+Junior+%2F+Intern+backend+roles+%F0%9F%9A%80" alt="Typing SVG"/>
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=FFD43B&center=true&vCenter=true&width=680&lines=Python+Backend+Developer+%F0%9F%90%8D;I+design+%26+build+REST+APIs+with+FastAPI+and+Django;Open+to+Junior+%2F+Intern+backend+roles+%F0%9F%9A%80" alt="Typing SVG"/>
 </p>
 
 <p align="center">
@@ -18,17 +18,15 @@
 
 I'm **Akbarxoja**, a **Python Backend Developer** from Tashkent, Uzbekistan 🇺🇿.
 I completed a **Python Backend Developer** course and have since built **several backend projects** —
-from HR & CRM systems to FinTech and E-Commerce APIs.
+from an HR & CRM API to a Telegram HR bot and a news portal.
 
-I combine solid backend fundamentals with **AI-assisted development**: I use **Claude**, **OpenAI Codex**
-and **ChatGPT** to plan, prototype and refactor faster — and I review and test every line before it ships.
+I focus on clean, tested REST APIs and keep learning every week.
 
 **What I bring to a team:**
 
 - ⚙️ **Clean REST APIs** — clear contracts, validation, authentication (JWT) & role-based access
 - 🗄️ **Reliable data layer** — PostgreSQL data modeling, SQLAlchemy / Django ORM, Redis caching
 - ⏱️ **Background processing** — Celery + Redis for notifications, reports and scheduled jobs
-- 🤖 **AI-powered productivity** — faster delivery without sacrificing code quality
 - 📈 **Fast learner** — started young, learning something new every week
 
 ---
@@ -62,23 +60,9 @@ and **ChatGPT** to plan, prototype and refactor faster — and I review and test
 
 ---
 
-## 🤖 AI-Assisted Development
+## 🤖 How I Work
 
-<p align="center">
-  <img src="https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white" alt="Claude"/>
-  <img src="https://img.shields.io/badge/OpenAI%20Codex-412991?style=for-the-badge&logo=openai&logoColor=white" alt="OpenAI Codex"/>
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white" alt="ChatGPT"/>
-</p>
-
-I treat AI as a **pair programmer**, not a replacement for engineering judgment:
-
-```text
- 1. Plan      →  break the task down & design the API contract with Claude / ChatGPT
- 2. Build     →  generate a first draft with Codex / Claude, then adapt it to the project
- 3. Review    →  read every line, refactor, check security & edge cases
- 4. Test      →  verify behaviour manually and with tests before shipping
- 5. Document  →  clear README, endpoints & setup instructions
-```
+I use AI tools as a pair programmer for planning and drafts — then I review every line, write tests and own the result.
 
 ---
 
@@ -110,11 +94,10 @@ I treat AI as a **pair programmer**, not a replacement for engineering judgment:
 
 <p align="center">
   <a href="mailto:akbarxojamuxiddinov8@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"/></a>
-  <a href="https://github.com/AkbarxojaMuxiddinov"><img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
  
 </p>
 
-<p align="center"><i>"I build reliable backend systems and use AI as an engineering tool — with review, responsibility and attention to detail."</i></p>
+<p align="center"><i>"I build reliable backend systems — with tests, review and attention to detail."</i></p>
 
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FFD43B,50:3776AB,100:0d1117&height=110&section=footer" width="100%" alt="footer"/>
