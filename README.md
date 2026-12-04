@@ -46,6 +46,16 @@
 
 `FastAPI` `aiogram 3` `SQLAlchemy` `PostgreSQL` `Docker`
 
+#### 🚕 [Yo‘lchi Taksi](https://github.com/AkbarxojaMuxiddinov/yolchi-taxi-bot)
+> **Problem:** passengers need to see the fare before booking, and dispatchers need to track each ride.<br/>
+> **Solution:** a Telegram bot and Mini App for booking, dispatching and tracking taxi rides.
+
+- 🗺️ Passengers pick a route and tariff on the map and see an **upfront fare** based on OSRM driving distance
+- 🚗 Dispatchers assign drivers in **Django Admin**. Drivers accept rides and update their status in Telegram
+- 📱 The Mini App supports **Uzbek and Russian** and verifies Telegram-signed requests
+
+`Django` `aiogram 3` `SQLite` `Telegram Mini App` `Leaflet` `OSRM`
+
 #### 📰 [News.uz Portal](https://github.com/AkbarxojaMuxiddinov/newsuz)
 > A news portal in Uzbek with user accounts, comments, saved articles, subscriptions and Telegram integration.
 
