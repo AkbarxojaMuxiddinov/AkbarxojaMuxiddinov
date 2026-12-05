@@ -24,6 +24,12 @@ I build Django APIs and Telegram apps that turn day-to-day work into clear workf
 
 `FastAPI` · `aiogram 3` · `SQLAlchemy` · `PostgreSQL` · `Docker`
 
+### [Kommunal Hisoblagich](https://github.com/AkbarxojaMuxiddinov/kommunal-hisoblagich) · [live demo](https://kommunal-hisoblagich.vercel.app)
+
+**From a meter photo to a monthly bill.** Users record gas and electricity readings, and the API calculates usage between readings, monthly totals and cost by tariff. A meter photo is read by Gemini AI and confirmed by the user before saving. Validation rejects readings that go backwards, duplicate dates and future dates.
+
+`FastAPI` · `SQLAlchemy` · `PostgreSQL` · `JWT` · `Gemini API` · `Docker`
+
 ### [News.uz Portal](https://github.com/AkbarxojaMuxiddinov/newsuz)
 
 An Uzbek-language news portal with user accounts, comments, saved articles, subscriptions and Telegram integration.
