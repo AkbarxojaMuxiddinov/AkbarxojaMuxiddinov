@@ -30,7 +30,7 @@ I build Django APIs and Telegram apps that turn day-to-day work into clear workf
 
 `FastAPI` · `SQLAlchemy` · `PostgreSQL` · `JWT` · `Gemini API` · `Docker`
 
-### [Archa Shop UZ](https://github.com/AkbarxojaMuxiddinov/archa-shop-uz)
+### [Archa Shop UZ](https://github.com/AkbarxojaMuxiddinov/archa-shop-uz) · [live demo](https://archa-shop-uz.vercel.app)
 
 **From a nursery catalog to a landscape portfolio.** Visitors explore plants in Uzbek or Russian, filter products and compare garden photos before and after. A custom Django admin manages the logo, home-page collage, image galleries and Instagram Reels covers. Public REST endpoints expose catalog and contact data.
 
