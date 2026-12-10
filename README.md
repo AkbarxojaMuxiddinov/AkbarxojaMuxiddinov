@@ -8,9 +8,9 @@ I build Django APIs and Telegram apps that turn day-to-day work into clear workf
 
 ### [Archa Shop UZ](https://github.com/AkbarxojaMuxiddinov/archa-shop-uz) · [live demo](https://archa-shop-uz.vercel.app)
 
-**From a nursery catalog to a landscape portfolio.** Visitors explore plants in Uzbek or Russian, filter products and compare garden photos before and after. A custom Django admin manages the logo, home-page collage, image galleries and Instagram Reels covers. Public REST endpoints expose catalog and contact data. A Gemini-powered AI garden advisor answers plant selection and care questions using catalog context.
+**A plant nursery catalog that opens like a mini app from Instagram.** Mobile-first link-in-bio home page whose buttons are fully managed from a custom Uzbek-language Django admin. Visitors browse plants in Uzbek or Russian with search, category filters, sorting and favorites, then order through Telegram. A Gemini-powered AI garden advisor answers plant selection and care questions using the live catalog. Deployed on Vercel with Neon PostgreSQL and Vercel Blob media.
 
-`Django` · `Django REST Framework` · `SQLite` · `JavaScript` · `Gemini API`
+`Django` · `Django REST Framework` · `PostgreSQL` · `JavaScript` · `Gemini API` · `Vercel`
 
 
 ### [B2B CRM & HR Management API](https://github.com/AkbarxojaMuxiddinov/B2B-CRM-HR-Management-API)
