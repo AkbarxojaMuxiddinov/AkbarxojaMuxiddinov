@@ -8,7 +8,7 @@ I build Django APIs and Telegram apps that turn day-to-day work into clear workf
 
 ### [Archa Shop UZ](https://github.com/AkbarxojaMuxiddinov/archa-shop-uz)
 
-**Backend for a plant nursery catalog.** Read-only REST API for bilingual Uzbek and Russian products and categories with filtering, search and photo galleries. An Uzbek-language Django admin manages the catalog, home page buttons and contact settings. A Gemini-powered AI garden advisor answers plant selection and care questions using the live catalog. PostgreSQL and Vercel Blob storage in production.
+**Backend for a plant nursery catalog.** Customers can upload a yard photo and ask Google Gemini which plants from the catalog would fit and where to plant them. The Django REST API serves Uzbek and Russian listings with search, filters and photo galleries. Staff manage plant heights and prices in USD or UZS through Django admin. I used AI coding tools to help build, debug and test the project.
 
 `Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
 
