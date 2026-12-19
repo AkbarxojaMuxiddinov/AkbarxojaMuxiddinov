@@ -13,11 +13,11 @@ I build Django APIs and Telegram apps that turn day-to-day work into clear workf
 `Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
 
 
-### [B2B CRM & HR Management API](https://github.com/AkbarxojaMuxiddinov/B2B-CRM-HR-Management-API)
+### [Briefly](https://github.com/AkbarxojaMuxiddinov/briefly-ai)
 
-**From a check-in to a payslip.** The API records attendance, calculates late arrivals and generates monthly payroll. Role-based permissions limit employees to their own records. Tests cover authentication, permissions and attendance rules.
+**AI analysis for freelance project briefs.** I integrated Google Gemini to turn a client message into a summary, requested tasks and follow-up questions. Freelancers can revisit the original request and its analysis in their private history.
 
-`Django REST Framework` · `PostgreSQL` · `JWT` · `Docker Compose`
+`Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
 
 ### [Yo‘lchi Taksi](https://github.com/AkbarxojaMuxiddinov/yolchi-taxi-bot)
 
@@ -42,6 +42,12 @@ I build Django APIs and Telegram apps that turn day-to-day work into clear workf
 An Uzbek-language news portal with user accounts, comments, saved articles, subscriptions and Telegram integration.
 
 `Django` · `Django REST Framework` · `Telegram API`
+
+### [B2B CRM & HR Management API](https://github.com/AkbarxojaMuxiddinov/B2B-CRM-HR-Management-API)
+
+**From a check-in to a payslip.** The API records attendance, calculates late arrivals and generates monthly payroll. Role-based permissions limit employees to their own records. Tests cover authentication, permissions and attendance rules.
+
+`Django REST Framework` · `PostgreSQL` · `JWT` · `Docker Compose`
 
 ---
 
