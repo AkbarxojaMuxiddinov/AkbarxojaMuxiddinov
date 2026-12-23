@@ -12,7 +12,7 @@ I build Django APIs and Telegram apps that turn day-to-day work into clear workf
 
 `Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
 
-### [Bugly](https://github.com/AkbarxojaMuxiddinov/bugly)
+### [Bugly](https://github.com/AkbarxojaMuxiddinov/bugly) · [live demo](https://bugly-eight.vercel.app)
 
 **AI help for understanding Python errors.** Google Gemini explains tracebacks in Uzbek, Russian and English, suggests corrections and generates practice exercises. Learners compare code changes and get feedback on their answers. Django REST APIs keep exercise reference answers server-side and restrict access to the browser session.
 
