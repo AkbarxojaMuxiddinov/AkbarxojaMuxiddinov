@@ -12,6 +12,12 @@ I build Django APIs and Telegram apps that turn day-to-day work into clear workf
 
 `Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
 
+### [Bugly](https://github.com/AkbarxojaMuxiddinov/bugly)
+
+**AI help for understanding Python errors.** Google Gemini explains tracebacks in Uzbek, Russian and English, suggests corrections and generates practice exercises. Learners compare code changes and get feedback on their answers. Django REST APIs keep exercise reference answers server-side and restrict access to the browser session.
+
+`Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
+
 ### [Archa Shop UZ](https://github.com/AkbarxojaMuxiddinov/archa-shop-uz)
 
 **Backend for a plant nursery catalog.** Customers can upload a yard photo and ask Google Gemini which plants from the catalog would fit and where to plant them. The Django REST API serves Uzbek and Russian listings with search, filters and photo galleries. Staff manage plant heights and prices in USD or UZS through Django admin. I used AI coding tools to help build, debug and test the project.
