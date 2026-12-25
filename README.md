@@ -2,7 +2,7 @@
 
 **Python Backend Developer** · Tashkent, Uzbekistan · Open to junior and internship roles
 
-I build Django APIs and Telegram apps that turn day-to-day work into clear workflows, from recording a check-in to dispatching a ride.
+I build Python backend applications, REST APIs and AI-powered tools. My projects combine LLM integration, RAG and embeddings to help people understand Python errors and analyze client requests.
 
 ## Projects I'm proud of
 
