@@ -14,9 +14,9 @@ I build Django APIs and Telegram apps that turn day-to-day work into clear workf
 
 ### [Bugly](https://github.com/AkbarxojaMuxiddinov/bugly) · [live demo](https://bugly-eight.vercel.app)
 
-**AI help for understanding Python errors.** Google Gemini explains tracebacks in Uzbek, Russian and English, suggests corrections and generates practice exercises. Learners compare code changes and get feedback on their answers. Django REST APIs keep exercise reference answers server-side and restrict access to the browser session.
+**AI help for understanding Python errors.** Google Gemini explains tracebacks in Uzbek, Russian and English, suggests corrections and evaluates practice answers. I added RAG with Gemini embeddings and cosine similarity to retrieve relevant Python references and show source links. Learners can select the faulty code line, explain their reasoning and receive AI feedback. Accounts provide private history and email password recovery.
 
-`Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
+`Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API` · `RAG` · `Embeddings`
 
 ### [Archa Shop UZ](https://github.com/AkbarxojaMuxiddinov/archa-shop-uz)
 
