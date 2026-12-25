@@ -6,17 +6,17 @@ I build Python backend applications, REST APIs and AI-powered tools. My projects
 
 ## Projects I'm proud of
 
-### [Briefly](https://github.com/AkbarxojaMuxiddinov/briefly-ai)
-
-**AI analysis for freelance project briefs.** I integrated Google Gemini to turn a client message into a summary, requested tasks and follow-up questions. Freelancers can revisit the original request and its analysis in their private history.
-
-`Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
-
 ### [Bugly](https://github.com/AkbarxojaMuxiddinov/bugly) · [live demo](https://bugly-eight.vercel.app)
 
 **AI help for understanding Python errors.** Google Gemini explains tracebacks in Uzbek, Russian and English, suggests corrections and evaluates practice answers. I added RAG with Gemini embeddings and cosine similarity to retrieve relevant Python references and show source links. Learners can select the faulty code line, explain their reasoning and receive AI feedback. Accounts provide private history and email password recovery.
 
 `Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API` · `RAG` · `Embeddings`
+
+### [Briefly](https://github.com/AkbarxojaMuxiddinov/briefly-ai)
+
+**AI analysis for freelance project briefs.** I integrated Google Gemini to turn a client message into a summary, requested tasks and follow-up questions. Freelancers can revisit the original request and its analysis in their private history.
+
+`Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
 
 ### [Archa Shop UZ](https://github.com/AkbarxojaMuxiddinov/archa-shop-uz)
 
