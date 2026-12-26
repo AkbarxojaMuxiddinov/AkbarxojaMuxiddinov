@@ -25,17 +25,17 @@ I build Python backend applications, REST APIs and AI-powered tools. My projects
 `Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
 
 
-### [Yo‘lchi Taksi](https://github.com/AkbarxojaMuxiddinov/yolchi-taxi-bot)
-
-**From a map pin to a completed ride.** The Telegram Mini App uses OSRM driving distance to calculate an upfront fare. Dispatchers assign rides in Django Admin, and drivers update ride status from the bot. The backend verifies Telegram-signed Mini App requests.
-
-`Django` · `aiogram 3` · `SQLite` · `Leaflet` · `OSRM`
-
 ### [Ustozly](https://github.com/AkbarxojaMuxiddinov/ustozly)
 
 A web app for tutors with attendance, homework, monthly payments and AI-written weekly reports for parents.
 
 `Django` · `Django REST Framework` · `Google Gemini`
+
+### [Yo‘lchi Taksi](https://github.com/AkbarxojaMuxiddinov/yolchi-taxi-bot)
+
+**From a map pin to a completed ride.** The Telegram Mini App uses OSRM driving distance to calculate an upfront fare. Dispatchers assign rides in Django Admin, and drivers update ride status from the bot. The backend verifies Telegram-signed Mini App requests.
+
+`Django` · `aiogram 3` · `SQLite` · `Leaflet` · `OSRM`
 
 ---
 
