@@ -31,11 +31,11 @@ I build Python backend applications, REST APIs and AI-powered tools. My projects
 
 `Django` · `aiogram 3` · `SQLite` · `Leaflet` · `OSRM`
 
-### [News.uz Portal](https://github.com/AkbarxojaMuxiddinov/newsuz)
+### [Ustozly](https://github.com/AkbarxojaMuxiddinov/ustozly)
 
-An Uzbek-language news portal with user accounts, comments, saved articles, subscriptions and Telegram integration.
+A web app for tutors with attendance, homework, monthly payments and AI-written weekly reports for parents.
 
-`Django` · `Django REST Framework` · `Telegram API`
+`Django` · `Django REST Framework` · `Google Gemini`
 
 ---
 
