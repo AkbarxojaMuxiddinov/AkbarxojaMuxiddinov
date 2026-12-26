@@ -25,7 +25,7 @@ I build Python backend applications, REST APIs and AI-powered tools. My projects
 `Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
 
 
-### [Ustozly](https://github.com/AkbarxojaMuxiddinov/ustozly)
+### [Ustozly](https://github.com/AkbarxojaMuxiddinov/ustozly) · [live demo](https://ustozly-teal.vercel.app)
 
 A web app for tutors with attendance, homework, monthly payments and AI-written weekly reports for parents.
 
