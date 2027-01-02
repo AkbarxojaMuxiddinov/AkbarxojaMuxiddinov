@@ -2,7 +2,7 @@
 
 **Python Backend Developer** · Tashkent, Uzbekistan · Open to junior and internship roles
 
-I build Python backend applications, REST APIs and AI-powered tools. My projects combine LLM integration, RAG and embeddings to help people understand Python errors and analyze client requests.
+I build Python backend applications and REST APIs with Django and Django REST Framework.
 
 ## Projects I'm proud of
 
@@ -14,13 +14,13 @@ I build Python backend applications, REST APIs and AI-powered tools. My projects
 
 ### [Briefly](https://github.com/AkbarxojaMuxiddinov/briefly-ai)
 
-**AI analysis for freelance project briefs.** I integrated Google Gemini to turn a client message into a summary, requested tasks and follow-up questions. Freelancers can revisit the original request and its analysis in their private history.
+**Project brief analysis for freelancers.** Briefly uses Google Gemini to turn a client message into a summary, requested tasks and follow-up questions. Embeddings and RAG retrieve similar analyses from the signed-in user's private history to provide context. Freelancers can revisit their briefs and updates.
 
-`Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
+`Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API` · `RAG` · `Embeddings`
 
 ### [Archa Shop UZ](https://github.com/AkbarxojaMuxiddinov/archa-shop-uz)
 
-**Backend for a plant nursery catalog.** Customers can upload a yard photo and ask Google Gemini which plants from the catalog would fit and where to plant them. The Django REST API serves Uzbek and Russian listings with search, filters and photo galleries. Staff manage plant heights and prices in USD or UZS through Django admin. I used AI coding tools to help build, debug and test the project.
+**Backend for a plant nursery catalog.** Customers can upload a yard photo and ask Google Gemini which plants from the catalog would fit and where to plant them. The Django REST API serves Uzbek and Russian listings with search, filters and photo galleries. Staff manage plant heights and prices in USD or UZS through Django admin.
 
 `Django` · `Django REST Framework` · `PostgreSQL` · `Gemini API`
 
